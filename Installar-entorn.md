@@ -38,24 +38,5 @@ Finalment, quan tinguem el *workspace* obert, seleccionarem el *target* de l'apl
 ### 5. Problemas de linkage:
 ld: warning: ignoring file /Users/miguel/Documents/Apps/UPC.Prova/upc.ios/Pods/GoogleAnalytics-iOS-SDK/libGoogleAnalyticsServices.a, missing required architecture x86_64 in file /Users/miguel/Documents/Apps/UPC.Prova/upc.ios/Pods/GoogleAnalytics-iOS-SDK/libGoogleAnalyticsServices.a (3 slices)
 
-Undefined symbols for architecture x86_64:
-
-  "_OBJC_CLASS_$_GAI", referenced from:
-
-      objc-class-ref in UPCAppDelegate.o
-
-      objc-class-ref in UPCViewController.o
-
-  "_OBJC_CLASS_$_GAIDictionaryBuilder", referenced from:
-
-      objc-class-ref in UPCViewController.o
-
-  "_kGAIScreenName", referenced from:
-
-      -[UPCViewController viewDidLoad] in UPCViewController.o
-
-ld: symbol(s) not found for architecture x86_64
-
-clang: error: linker command failed with exit code 1 (use -v to see invocation)
-
-
+Posible Solución: 
+En UPC -> General -> Linked Frameworks and Libraries borrar la librería CoreData.framework, compilar, volverla a añadir y volver a compilar.
