@@ -35,8 +35,11 @@ Aquesta operació pot trigar força; és normal, només cal que ens esperem a qu
 
 Finalment, quan tinguem el *workspace* obert, seleccionarem el *target* de l'aplicació desitjat i el dispositiu o simulador que volguem... i construïm el projecte!
 
-### 5. Problemas de linkage:
-ld: warning: ignoring file /Users/miguel/Documents/Apps/UPC.Prova/upc.ios/Pods/GoogleAnalytics-iOS-SDK/libGoogleAnalyticsServices.a, missing required architecture x86_64 in file /Users/miguel/Documents/Apps/UPC.Prova/upc.ios/Pods/GoogleAnalytics-iOS-SDK/libGoogleAnalyticsServices.a (3 slices)
+### 5. Problemas de compilación o linkage:
 
-Posible Solución: 
-En UPC -> General -> Linked Frameworks and Libraries borrar la librería CoreData.framework, compilar, volverla a añadir y volver a compilar.
+Normalmente si se limpia el proyecto y se vuelve a compilar funciona. Se pueden limpiar varias cosas:
+
+- Clean (may+cmd+K)
+- Clean Build Folder (alt+may+cmd+K)
+- Borrar el directorio de Derived Data: Preferences -> Locations ->Derived Data. Sale un path con una flecha al lado. Si se pulsa la flecha se abre un Finder con el directorio de Derived Data de XCode. Se puede borrar sin miedo, enseguida se vuelve a crear.
+- Borrar los directorios Pods, *.xcworkspace y el fichero Podfile.lock y ejecutar pod install
